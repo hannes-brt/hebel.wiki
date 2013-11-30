@@ -1,1 +1,1 @@
-Welcome to the litzelstetten wiki!
+Welcome to the Hebel wiki!
